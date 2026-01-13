@@ -1,0 +1,8 @@
+
+{
+  "name": "EduPlan 35 - Kế hoạch Dạy học Tiểu học",
+  "description": "Ứng dụng lập kế hoạch dạy học 35 tuần tích hợp khung năng lực số theo Công văn 32/2018, 3456/2025 và 02/2025 dành cho giáo viên Tiểu học.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
